@@ -1,0 +1,23 @@
+# 大体积二进制 / 版权物 —— 永远不进仓库
+*.iso
+*.exe
+*.msi
+*.rar
+*.7z
+*.zip
+*.img
+*.vdi
+*.vbox-extpack
+*.sys
+*.cat
+*.dll
+*.bin
+*.exe.txt
+
+# 运行产物 / 日志 / 缓存
+__pycache__/
+*.pyc
+*.log
+*_log.txt
+*.png
+*.pcap
